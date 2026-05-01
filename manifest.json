@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "FocusFlow Pomodoro",
+  "description": "Minimal Pomodoro timer with focus warning and session tracking.",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "FocusFlow",
+    "default_popup": "index.html"
+  }
+}
