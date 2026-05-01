@@ -10,10 +10,9 @@
 
 body {
   margin: 0;
-  padding: 12px;
-  width: 360px;
-  display: flex;
-  justify-content: center;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
   background: #f2f6ff;
 }
 
